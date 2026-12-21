@@ -407,7 +407,8 @@ draw(){const s=S;drawBG(LV[5],s.t*40,0,s.t);
   cx.save();cx.translate(200,500);cx.scale(1.05,1.05);art_final(s.t,{col:Math.floor(s.t*1.2)%6});cx.restore();
   const g=cx.createLinearGradient(430,0,930,0);RB.forEach((c,k)=>g.addColorStop(k/5,c));
   cx.font=`800 84px ${FONT}`;cx.textAlign='center';cx.textBaseline='middle';cx.lineWidth=12;cx.strokeStyle='#1a0b2e';cx.lineJoin='round';cx.strokeText('DUNGEONS',690,110,470);cx.fillStyle=g;cx.fillText('DUNGEONS',690,110,470);
-  txt('Collect the 6 crystals!',690,185,28,'#fff');
+  txt('Idea and Illustration by Ethan Kim',690,160,19,'#ffe9a8');
+  txt('Collect the 6 crystals!',690,197,26,'#fff');
   txt('Choose your hero',690,235,24,'#ffd93b');
   for(let k=0;k<2;k++){const x=k?755:585,sel=s.sel===k;cx.fillStyle=sel?'rgba(255,217,59,.35)':'rgba(255,255,255,.1)';rrect(x-75,260,150,200,18);cx.fill();if(sel){cx.strokeStyle='#ffd93b';cx.lineWidth=4;rrect(x-75,260,150,200,18);cx.stroke()}
     cx.save();cx.translate(x,440-(sel?Math.abs(Math.sin(s.t*5))*10:0));cx.scale(1.9,1.9);art_hero(k,s.t,{});cx.restore()}
